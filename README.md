@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/karmilanerila/password-grandmother-0303/rank.svg)
 ![reward](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/karmilanerila/password-grandmother-0303/reward.svg)
 
-Bounty: https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355
+Bounty: [Forgot Your Password Again: The One-Line Excuse](https://make.fun/bounty/u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
 
 One funny line, at most 140 characters: the excuse given after forgetting a
 password again, carrying one believable personal detail. The entry is written
